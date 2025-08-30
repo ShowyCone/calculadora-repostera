@@ -47,7 +47,7 @@
 }
 
 body {
-  background: linear-gradient(135deg, #f8fafc 0%, #e0e7ff 100%);
+  background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 100%);
   font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
   margin: 0;
   min-height: 100vh;
@@ -60,7 +60,7 @@ body {
   margin: 32px auto;
   background: #fff;
   border-radius: 22px;
-  box-shadow: 0 6px 32px rgba(60, 60, 120, 0.13);
+  box-shadow: 0 6px 32px rgba(236, 72, 153, 0.13);
   padding: 36px 20px 28px 20px;
   display: flex;
   flex-direction: column;
@@ -74,7 +74,7 @@ body {
     max-width: 98vw;
     margin: 12px auto;
     padding: 18px 6px 16px 6px;
-    box-shadow: 0 2px 12px rgba(60, 60, 120, 0.1);
+    box-shadow: 0 2px 12px rgba(236, 72, 153, 0.1);
   }
   h2 {
     font-size: 1.2rem;
@@ -83,7 +83,7 @@ body {
 
 h2 {
   text-align: center;
-  color: #4f46e5;
+  color: #ec4899;
   margin-bottom: 10px;
   font-weight: 700;
   font-size: 1.5rem;
@@ -102,34 +102,20 @@ label {
 .input-number,
 select,
 #scale-amount {
-  /* Asegura que #scale-amount tenga los mismos estilos que .input-number */
-  #scale-amount {
-    padding: 10px 12px;
-    border-radius: 8px;
-    border: 1px solid #c7d2fe;
-    font-size: 1rem;
-    background: #f1f5f9;
-    transition: border 0.2s, box-shadow 0.2s;
-    box-shadow: 0 1px 4px rgba(99, 102, 241, 0.04);
-  }
-  #scale-amount:focus {
-    border: 1.5px solid #6366f1;
-    outline: none;
-    box-shadow: 0 2px 8px rgba(99, 102, 241, 0.1);
-  }
   padding: 10px 12px;
   border-radius: 8px;
-  border: 1px solid #c7d2fe;
+  border: 1px solid #f9a8d4;
   font-size: 1rem;
-  background: #f1f5f9;
+  background: #fdf2f8;
   transition: border 0.2s, box-shadow 0.2s;
-  box-shadow: 0 1px 4px rgba(99, 102, 241, 0.04);
+  box-shadow: 0 1px 4px rgba(236, 72, 153, 0.04);
 }
 .input-number:focus,
-select:focus {
-  border: 1.5px solid #6366f1;
+select:focus,
+#scale-amount:focus {
+  border: 1.5px solid #ec4899;
   outline: none;
-  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.1);
+  box-shadow: 0 2px 8px rgba(236, 72, 153, 0.1);
 }
 
 button,
@@ -137,14 +123,14 @@ button,
 #scale-btn,
 #add-ingredient {
   padding: 12px;
-  background: linear-gradient(90deg, #6366f1 0%, #818cf8 100%);
+  background: linear-gradient(90deg, #ec4899 0%, #f472b6 100%);
   color: #fff;
   border: none;
   border-radius: 8px;
   font-size: 1.08rem;
   font-weight: 500;
   cursor: pointer;
-  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.08);
+  box-shadow: 0 2px 8px rgba(236, 72, 153, 0.08);
   transition: background 0.2s, transform 0.1s;
   margin-top: 6px;
   margin-bottom: 6px;
@@ -153,16 +139,16 @@ button:hover,
 #calc-btn:hover,
 #scale-btn:hover,
 #add-ingredient:hover {
-  background: linear-gradient(90deg, #818cf8 0%, #6366f1 100%);
+  background: linear-gradient(90deg, #f472b6 0%, #ec4899 100%);
   transform: translateY(-2px) scale(1.03);
 }
 
 #add-ingredient {
-  background: linear-gradient(90deg, #22d3ee 0%, #6366f1 100%);
+  background: linear-gradient(90deg, #d40666 0%, #ec4899 100%);
   margin-bottom: 0;
 }
 #add-ingredient:hover {
-  background: linear-gradient(90deg, #6366f1 0%, #22d3ee 100%);
+  background: linear-gradient(90deg, #ec4899 0%, #d40666 100%);
 }
 
 .ingredient-row {
@@ -206,19 +192,19 @@ button:hover,
 #percentages,
 #scaled-result {
   margin-top: 10px;
-  background: #eef2ff;
-  color: #3730a3;
+  background: #fce7f3;
+  color: #be185d;
   border-radius: 8px;
   padding: 14px;
   font-size: 1.08rem;
   text-align: center;
   min-height: 32px;
-  box-shadow: 0 1px 4px rgba(99, 102, 241, 0.06);
+  box-shadow: 0 1px 4px rgba(236, 72, 153, 0.06);
   word-break: break-word;
 }
 
 hr {
   border: none;
-  border-top: 1.5px solid #e0e7ff;
+  border-top: 1.5px solid #f9a8d4;
   margin: 18px 0 10px 0;
 }

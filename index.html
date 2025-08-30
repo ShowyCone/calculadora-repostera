@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Calc</title>
+  </head>
+  <body>
+    <main class="container">
+      <h2>Calculadora inteligente de recetas</h2>
+      <form id="ingredients-form">
+        <div id="ingredients-list">
+          <!-- Ingredientes se agregan aquí -->
+        </div>
+        <button type="button" id="add-ingredient">Agregar ingrediente</button>
+      </form>
+      <button id="calc-btn">Calcular porcentajes</button>
+      <div id="percentages"></div>
+      <hr />
+      <div class="scale-controls">
+        <label for="scale-ingredient">Escalar receta:</label>
+        <div class="scale-row">
+          <select id="scale-ingredient"></select>
+          <input
+            id="scale-amount"
+            type="number"
+            min="0"
+            step="any"
+            placeholder="Cantidad en gramos"
+          />
+          <button id="scale-btn">Escalar</button>
+        </div>
+      </div>
+      <div id="scaled-result"></div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

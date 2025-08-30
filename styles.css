@@ -1,0 +1,224 @@
+/* Escalado de receta layout */
+.scale-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+.scale-controls label {
+  font-weight: 500;
+  margin-bottom: 2px;
+}
+.scale-row {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+.scale-row select {
+  flex: 2 1 160px;
+  min-width: 110px;
+  max-width: 200px;
+}
+.scale-row input[type='number'] {
+  flex: 1 1 120px;
+  min-width: 80px;
+  max-width: 140px;
+}
+.scale-row button {
+  flex: 1 1 120px;
+  min-width: 90px;
+  max-width: 140px;
+  padding: 10px 0;
+}
+
+@media (max-width: 600px) {
+  .scale-row {
+    flex-direction: column;
+    gap: 6px;
+    align-items: stretch;
+  }
+  .scale-row select,
+  .scale-row input[type='number'],
+  .scale-row button {
+    min-width: 0;
+    width: 100%;
+    flex: unset;
+  }
+}
+
+body {
+  background: linear-gradient(135deg, #f8fafc 0%, #e0e7ff 100%);
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  color: #222;
+}
+
+.container {
+  width: 100%;
+  max-width: 430px;
+  margin: 32px auto;
+  background: #fff;
+  border-radius: 22px;
+  box-shadow: 0 6px 32px rgba(60, 60, 120, 0.13);
+  padding: 36px 20px 28px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  align-items: stretch;
+  transition: box-shadow 0.2s;
+}
+
+@media (max-width: 600px) {
+  .container {
+    max-width: 98vw;
+    margin: 12px auto;
+    padding: 18px 6px 16px 6px;
+    box-shadow: 0 2px 12px rgba(60, 60, 120, 0.1);
+  }
+  h2 {
+    font-size: 1.2rem;
+  }
+}
+
+h2 {
+  text-align: center;
+  color: #4f46e5;
+  margin-bottom: 10px;
+  font-weight: 700;
+  font-size: 1.5rem;
+  letter-spacing: 0.5px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  font-size: 1rem;
+  color: #374151;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.input-number,
+select,
+#scale-amount {
+  /* Asegura que #scale-amount tenga los mismos estilos que .input-number */
+  #scale-amount {
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #c7d2fe;
+    font-size: 1rem;
+    background: #f1f5f9;
+    transition: border 0.2s, box-shadow 0.2s;
+    box-shadow: 0 1px 4px rgba(99, 102, 241, 0.04);
+  }
+  #scale-amount:focus {
+    border: 1.5px solid #6366f1;
+    outline: none;
+    box-shadow: 0 2px 8px rgba(99, 102, 241, 0.1);
+  }
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #c7d2fe;
+  font-size: 1rem;
+  background: #f1f5f9;
+  transition: border 0.2s, box-shadow 0.2s;
+  box-shadow: 0 1px 4px rgba(99, 102, 241, 0.04);
+}
+.input-number:focus,
+select:focus {
+  border: 1.5px solid #6366f1;
+  outline: none;
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.1);
+}
+
+button,
+#calc-btn,
+#scale-btn,
+#add-ingredient {
+  padding: 12px;
+  background: linear-gradient(90deg, #6366f1 0%, #818cf8 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.08rem;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.08);
+  transition: background 0.2s, transform 0.1s;
+  margin-top: 6px;
+  margin-bottom: 6px;
+}
+button:hover,
+#calc-btn:hover,
+#scale-btn:hover,
+#add-ingredient:hover {
+  background: linear-gradient(90deg, #818cf8 0%, #6366f1 100%);
+  transform: translateY(-2px) scale(1.03);
+}
+
+#add-ingredient {
+  background: linear-gradient(90deg, #22d3ee 0%, #6366f1 100%);
+  margin-bottom: 0;
+}
+#add-ingredient:hover {
+  background: linear-gradient(90deg, #6366f1 0%, #22d3ee 100%);
+}
+
+.ingredient-row {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 6px;
+  align-items: center;
+}
+.ingredient-row input[type='text'] {
+  flex: 2 1 200px;
+  min-width: 120px;
+  max-width: 250px;
+}
+.ingredient-row input[type='number'] {
+  flex: 1 1 120px;
+  min-width: 80px;
+  max-width: 140px;
+}
+.ingredient-row button {
+  flex: 0 0 38px;
+  padding: 0 10px;
+  background: #f87171;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1.1rem;
+  box-shadow: none;
+  margin: 0;
+  transition: background 0.2s;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ingredient-row button:hover {
+  background: #ef4444;
+}
+
+#percentages,
+#scaled-result {
+  margin-top: 10px;
+  background: #eef2ff;
+  color: #3730a3;
+  border-radius: 8px;
+  padding: 14px;
+  font-size: 1.08rem;
+  text-align: center;
+  min-height: 32px;
+  box-shadow: 0 1px 4px rgba(99, 102, 241, 0.06);
+  word-break: break-word;
+}
+
+hr {
+  border: none;
+  border-top: 1.5px solid #e0e7ff;
+  margin: 18px 0 10px 0;
+}
